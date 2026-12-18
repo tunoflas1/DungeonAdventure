@@ -6,7 +6,6 @@ Choose a Warrior or a Mage, fight through four rooms and defeat the Dungeon Lord
 
 - [Project repository](https://github.com/tunoflas1/DungeonAdventure)
 - [Project report](Dungeon_Adventure_Report.pdf)
-- The demo video link is pending.
 
 ## Run the game
 
